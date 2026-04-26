@@ -1,0 +1,2 @@
+langdetect==1.0.9
+langcodes==3.4.0
